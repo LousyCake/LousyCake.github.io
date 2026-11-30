@@ -1,32 +1,65 @@
-# LousyCake Portfolio
+# Personal Portfolio Website
 
-Welcome to the GitHub repository for **LousyCake's Personal Portfolio**. This repository contains the source code for LousyCake's personal portfolio website hosted at [Lousycake.github.io](https://lousycake.github.io/).
+This repository contains the source for the GitHub Pages website published at [lousycake.github.io](https://lousycake.github.io/).
 
-## Table of Contents
+## Overview
 
-- [Introduction](#introduction)
-- [Features](#features)
-- [File Structure](#file-structure)
+The site is a static portfolio built with HTML, CSS, and JavaScript. Its source includes page layouts, visual assets, custom fonts, styling, and interaction scripts.
 
-## Introduction
+## Features documented in the source
 
-LousyCake's portfolio website is a showcase of creativity, design, and technical skills. The website is built using HTML, CSS, and JavaScript. It includes sections for showcasing a collection of projects, providing information about the creator, and sharing achievements, services, and blog posts.
+- Responsive portfolio pages.
+- Dark and light visual themes.
+- Interactive image-grid presentation.
+- Dedicated content pages and visual sections.
+- Custom typography and animation/scroll-related scripts.
 
-## Features
+## Technology
 
-- **Dark/Light Theme Toggle:** Users can toggle between dark and light themes for a personalized experience.
-- **Dynamic Grid:** The grid section dynamically displays a collection of images in an attractive layout.
-- **Portfolio Sections:**
-  - **About:** Information about Anshul Shukla, the creator of the website, and his interests.
-  - **ShowCase:** A creative section showcasing the essence of design.
-  - **Portfolio:** Sections for Certificates and Achievements, Services, and Blogs.
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
 
-## File Structure
-- **css/:** Contains the stylesheets used for the website.
-- **img/:** Houses the images used in the portfolio, including the grid images.
-- **js/:** Contains JavaScript files responsible for website functionality.
-- **Images/:** Stores additional images, including the favicon.
-- **Cake.html, university.html, about.html:** Individual HTML files for the Cake, University, and About sections.
+## Repository structure
 
+```text
+.
+├── Fonts/       # Local web fonts
+├── Images/      # Portfolio artwork and visual assets
+├── css/         # Page and theme stylesheets
+├── img/         # Image-grid assets
+├── js/          # Interaction and animation scripts
+├── index.html
+├── about.html
+└── README.md
+```
 
-Thank you for checking out LousyCake's Portfolio! If you have any questions or suggestions, feel free to reach out.
+## Local preview
+
+Because this is a static website, it can be previewed with a local HTTP server.
+
+For example, with Python installed:
+
+```bash
+python -m http.server 8000
+```
+
+Open `http://localhost:8000` in a browser.
+
+Some browser features may behave differently when opening HTML files directly from the filesystem, so using a local HTTP server is recommended.
+
+## Deployment
+
+The public site is hosted through GitHub Pages. Changes pushed to the configured publishing branch are reflected according to the repository's Pages configuration.
+
+## Maintenance notes
+
+- Keep asset paths and filename casing consistent; GitHub Pages hosting is case-sensitive.
+- Optimize large images and fonts to improve page load performance.
+- Test page layouts and navigation at desktop and mobile widths before publishing.
+- Avoid committing generated build artifacts or unused dependencies.
+
+## License
+
+Refer to the repository's [LICENSE](./LICENSE) file if present and to the licenses of any third-party assets or fonts used by the site.
