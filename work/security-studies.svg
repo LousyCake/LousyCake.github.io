@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="bg" cx="30%" cy="20%" r="90%">
+      <stop offset="0" stop-color="#16214a"/>
+      <stop offset="1" stop-color="#080c1a"/>
+    </radialGradient>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" fill="none" stroke="#7f9be0" stroke-opacity=".08" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <text x="110" y="140" font-family="Consolas, monospace" font-size="30" letter-spacing="6" fill="#8fd6ea">CYBERSECURITY_PROJECTS /</text>
+  <!-- the trunk: one route the five entries branch from -->
+  <path d="M150 210 C150 420 150 640 150 860" fill="none" stroke="#5b74b8" stroke-width="3"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#e3e8f4">
+    <g transform="translate(150 250)">
+      <path d="M0 0 C60 0 80 0 130 0" stroke="#5b74b8" stroke-width="3" fill="none"/><circle r="9" fill="#8fd6ea"/>
+      <text x="160" y="12" font-size="46" font-weight="600">Application Security Assessment</text>
+      <text x="160" y="58" font-size="26" fill="#9aa6c4">risk identification · common weaknesses · remediation planning</text>
+    </g>
+    <g transform="translate(150 400)">
+      <path d="M0 0 C60 0 80 0 130 0" stroke="#5b74b8" stroke-width="3" fill="none"/><circle r="9" fill="#8fd6ea"/>
+      <text x="160" y="12" font-size="46" font-weight="600">Data Security Governance &amp; Compliance</text>
+      <text x="160" y="58" font-size="26" fill="#9aa6c4">classification · protection requirements · governance roles</text>
+    </g>
+    <g transform="translate(150 550)">
+      <path d="M0 0 C60 0 80 0 130 0" stroke="#5b74b8" stroke-width="3" fill="none"/><circle r="9" fill="#8fd6ea"/>
+      <text x="160" y="12" font-size="46" font-weight="600">Endpoint Security Hardening</text>
+      <text x="160" y="58" font-size="26" fill="#9aa6c4">password &amp; lockout policy · audit policy · backup and recovery</text>
+    </g>
+    <g transform="translate(150 700)">
+      <path d="M0 0 C60 0 80 0 130 0" stroke="#5b74b8" stroke-width="3" fill="none"/><circle r="9" fill="#8fd6ea"/>
+      <text x="160" y="12" font-size="46" font-weight="600">Network Security Architecture &amp; SIEM</text>
+      <text x="160" y="58" font-size="26" fill="#9aa6c4">segmentation · Zero Trust principles · log collection and SIEM flow</text>
+    </g>
+    <g transform="translate(150 850)">
+      <path d="M0 0 C60 0 80 0 130 0" stroke="#a493f0" stroke-width="3" fill="none"/><circle r="9" fill="#a493f0"/>
+      <text x="160" y="12" font-size="46" font-weight="600">Password Strength Checker</text>
+      <text x="160" y="58" font-size="26" fill="#9aa6c4">HTML · CSS · JavaScript — a demonstration</text>
+    </g>
+  </g>
+</svg>
